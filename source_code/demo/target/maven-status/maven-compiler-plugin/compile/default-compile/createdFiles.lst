@@ -1,0 +1,13 @@
+com\servlet\LoginServlet.class
+com\dao\MovieDAO.class
+com\dao\Member.class
+com\dao\RegisterDao.class
+com\dao\LoginBean.class
+com\dao\LoginDao.class
+com\servlet\EditMoviesServlet.class
+com\db\DBConnect.class
+com\entity\MoviesDetails.class
+com\servlet\Register.class
+com\servlet\AddMoviesServlet.class
+com\servlet\MoviesDeleteServlet.class
+com\dao\MovieDAOImpl.class
